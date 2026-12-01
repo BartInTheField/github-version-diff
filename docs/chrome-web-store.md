@@ -80,6 +80,25 @@ screenshot.
 **Summary**: Compare any two versions of a GitHub pull request, including across force-pushes. Works on GitHub and
 Linear Diffs.
 
+**Description** (plain text; the store doesn't render Markdown):
+
+```text
+PR Versions adds a Graphite-style version picker to a GitHub pull request's Files changed tab, and to the same PR in Linear Diffs. Every push to the PR branch is a version, including the states that force-pushes threw away. Pick any two and Open diff shows exactly what changed between them, in GitHub's own compare view.
+
+A colleague or an agent says "pushed the fix" after three force-pushes. You only want to see what changed since the version you reviewed. Open the picker: it already says Your last review → latest.
+
+• One version per push, like Graphite. v1 is the state the PR was opened with, and every push adds one.
+• Force-pushes keep their history. Compare any two versions, across as many amends and rebases as you like.
+• Picks up where you left off. The default range starts at your last review or the last version you opened, and shows how many versions are new.
+• Warns about rebases. When a range crosses a rebase, it says so and lists the files that changed only on the base branch.
+• Follows your theme on GitHub (light, dark, dimmed, high contrast) and on Linear.
+• No setup. It reads the pages you can already see, with your normal GitHub login. A read-only GitHub token is optional.
+
+Privacy: no server, no analytics, no tracking. It only talks to github.com, and to api.github.com if you add a token. What it stores stays in your browser.
+
+Open source (MIT): https://github.com/BartInTheField/github-version-diff
+```
+
 **Category**: Developer Tools
 
 **Single purpose**: Adds a version picker to GitHub pull requests, so a reviewer can see what changed between any two
