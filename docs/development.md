@@ -14,7 +14,7 @@ mise run screenshot
 mise run zip       # → pr-versions.zip
 ```
 
-Without mise: Node 22, then `npm ci`, `npx playwright install chromium`, and the same names as `npm run` scripts.
+Without mise: Node 26, then `npm ci`, `npx playwright install chromium`, and the same names as `npm run` scripts.
 
 After a rebuild, click reload on the extension card in `chrome://extensions` and reload the PR page.
 
