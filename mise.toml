@@ -1,5 +1,5 @@
 [tools]
-node = "24.24.0"
+node = "26.15.0"
 
 [tasks.setup]
 description = "Install npm dependencies and Playwright's Chromium"
